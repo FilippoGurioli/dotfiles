@@ -1983,27 +1983,27 @@
     "ProfileManager": {
         "exit_profile": {
             "enabled": false,
-            "name": "WorkGreenBreathe"
+            "name": ""
         },
         "open_profile": {
-            "enabled": false,
-            "name": "WorkGreenBreathe"
+            "enabled": true,
+            "name": ""
         },
         "resume_profile": {
-            "enabled": false,
-            "name": "WorkGreenBreathe"
+            "enabled": true,
+            "name": ""
         },
         "service_shutdown_profile": {
             "enabled": false,
-            "name": "WorkGreenBreathe"
+            "name": ""
         },
         "service_startup_profile": {
-            "enabled": false,
-            "name": "WorkGreenBreathe"
+            "enabled": true,
+            "name": ""
         },
         "suspend_profile": {
             "enabled": false,
-            "name": "WorkGreenBreathe"
+            "name": ""
         }
     },
     "Server": {
@@ -2013,7 +2013,7 @@
         "legacy_workaround": false
     },
     "UserInterface": {
-        "run_zone_checks": true,
+        "run_zone_checks": false,
         "tabs_on_top": true
     }
 }
