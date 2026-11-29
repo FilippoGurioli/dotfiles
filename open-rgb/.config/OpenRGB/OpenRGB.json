@@ -1983,27 +1983,27 @@
     "ProfileManager": {
         "exit_profile": {
             "enabled": false,
-            "name": "green-breathe"
+            "name": "static-green"
         },
         "open_profile": {
             "enabled": true,
-            "name": "green-breathe"
+            "name": "static-green"
         },
         "resume_profile": {
             "enabled": true,
-            "name": "green-breathe"
+            "name": "static-green"
         },
         "service_shutdown_profile": {
             "enabled": false,
-            "name": "green-breathe"
+            "name": "static-green"
         },
         "service_startup_profile": {
             "enabled": true,
-            "name": "green-breathe"
+            "name": "static-green"
         },
         "suspend_profile": {
             "enabled": false,
-            "name": "green-breathe"
+            "name": "static-green"
         }
     },
     "Server": {
@@ -2013,6 +2013,9 @@
         "legacy_workaround": false
     },
     "UserInterface": {
+        "geometry": {
+            "width": -1
+        },
         "run_zone_checks": false,
         "tabs_on_top": true
     }
