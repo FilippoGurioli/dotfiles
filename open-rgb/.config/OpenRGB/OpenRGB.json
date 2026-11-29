@@ -1983,27 +1983,27 @@
     "ProfileManager": {
         "exit_profile": {
             "enabled": false,
-            "name": ""
+            "name": "green-breathe"
         },
         "open_profile": {
             "enabled": true,
-            "name": ""
+            "name": "green-breathe"
         },
         "resume_profile": {
             "enabled": true,
-            "name": ""
+            "name": "green-breathe"
         },
         "service_shutdown_profile": {
             "enabled": false,
-            "name": ""
+            "name": "green-breathe"
         },
         "service_startup_profile": {
             "enabled": true,
-            "name": ""
+            "name": "green-breathe"
         },
         "suspend_profile": {
             "enabled": false,
-            "name": ""
+            "name": "green-breathe"
         }
     },
     "Server": {

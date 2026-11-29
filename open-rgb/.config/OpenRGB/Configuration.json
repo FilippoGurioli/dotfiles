@@ -1,0 +1,141 @@
+{
+    "controllers": [
+        {
+            "active_mode": 0,
+            "colors": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "configuration": null,
+            "description": "MSI Mystic Light Device (761-byte)",
+            "display_name": "",
+            "flags": 1,
+            "leds": [
+                {
+                    "name": "JARGB 1, LED 1"
+                },
+                {
+                    "name": "JARGB 1, LED 2"
+                },
+                {
+                    "name": "JARGB 1, LED 3"
+                },
+                {
+                    "name": "JARGB 1, LED 4"
+                },
+                {
+                    "name": "JARGB 1, LED 5"
+                },
+                {
+                    "name": "JARGB 1, LED 6"
+                },
+                {
+                    "name": "JARGB 1, LED 7"
+                },
+                {
+                    "name": "JARGB 1, LED 8"
+                },
+                {
+                    "name": "JARGB 1, LED 9"
+                },
+                {
+                    "name": "JARGB 1, LED 10"
+                },
+                {
+                    "name": "JARGB 1, LED 11"
+                },
+                {
+                    "name": "JARGB 1, LED 12"
+                }
+            ],
+            "location": "HID: /dev/hidraw9",
+            "modes": [
+                {
+                    "brightness": 10,
+                    "brightness_max": 10,
+                    "brightness_min": 10,
+                    "color_mode": 1,
+                    "colors_max": 0,
+                    "colors_min": 0,
+                    "direction": 0,
+                    "flags": 32,
+                    "name": "Direct",
+                    "speed": 0,
+                    "speed_max": 0,
+                    "speed_min": 0
+                }
+            ],
+            "name": "MSI MYSTIC LIGHT",
+            "serial": "7E5124092002",
+            "type": 0,
+            "vendor": "MSI",
+            "version": "AP/LD  / ",
+            "zones": [
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JAF",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 4158,
+                    "leds_count": 12,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JARGB 1",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JARGB 2",
+                    "type": 1
+                },
+                {
+                    "display_name": "",
+                    "flags": 62,
+                    "leds_count": 0,
+                    "leds_max": 240,
+                    "leds_min": 0,
+                    "matrix_map": {
+                        "height": 0,
+                        "width": 0
+                    },
+                    "name": "JARGB 3",
+                    "type": 1
+                }
+            ]
+        }
+    ],
+    "profile_name": "Controller Configuration",
+    "profile_version": 6
+}
