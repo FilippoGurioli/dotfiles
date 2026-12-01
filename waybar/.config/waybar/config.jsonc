@@ -144,7 +144,7 @@
     "custom/updates": {
         "exec": "$HOME/.config/waybar/scripts/updates.sh",
         "return-type": "json",
-        "interval": 3600,
+        "interval": 60,
         "signal": 1,
         "on-click": "foot -e sudo pacman -Syu"
     }
